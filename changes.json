@@ -1,0 +1,3 @@
+{"changes": [
+  {"version": 1, "date": "2026-12-29", "items": ["Waves of light on the side LEDs while the unit is connected in MTP.", "Fix: the LEDs no longer freeze when MTP or disk mode opens during playback."]}
+]}

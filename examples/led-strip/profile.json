@@ -1,0 +1,79 @@
+{
+ "schema": 2,
+ "id": "op1f-1.7.3-led-strip",
+ "device": "OP-1 Field",
+ "firmware_version": "1.7.3+0",
+ "cpu": "bf703",
+ "about": [
+  "The four places where the pack `led strip` changes OS 1.7.3+0 of the OP-1 Field. No byte of the firmware is in this file.",
+  "It has the form of profiles/op1f-1.7.3.json, which says what each field means."
+ ],
+ "stock_sha256": "d134eb1ac7ad88e8370d988329cd5d7419f016005b1d269034f9cf7166fad0ec",
+ "stock_bytes": 2079016,
+ "module_base": "0x8d2e4234",
+ "reserved_bytes": 2097152,
+ "patches": [
+  {
+   "address": "0x8c0c75c8",
+   "length": 8,
+   "sum": "0xe4c02d3e",
+   "group": "led-strip",
+   "name": "In the function that opens the disk mode (MTP and drive): the call that stops the level meter of the lights."
+  },
+  {
+   "address": "0x8c0d8970",
+   "length": 8,
+   "sum": "0x373ad6ef",
+   "group": "led-strip",
+   "name": "In the level meter of the lights, once in 20 audio blocks: the load of the address of the meter's switch."
+  },
+  {
+   "address": "0x8491aae8",
+   "length": 4,
+   "sum": "0xa3e97678",
+   "group": "led-strip",
+   "name": "In the table of functions the MTP side works with: the one that reads a file for the computer."
+  },
+  {
+   "address": "0x8491aaec",
+   "length": 4,
+   "sum": "0xe03b4830",
+   "group": "led-strip",
+   "name": "In the table of functions the MTP side works with: the one that writes a file for the computer."
+  }
+ ],
+ "image": [],
+ "tables": [
+  {
+   "file": "examples/led-strip/led-strip_table.s",
+   "part": "led-strip",
+   "symbol": "op1f_boot_table",
+   "entries": [
+    {
+     "address": "0x8c0c75c8",
+     "form": "call",
+     "target": "led_strip_disk_opens",
+     "does": "Stops the level meter as before, then has the lights begin."
+    },
+    {
+     "address": "0x8c0d8970",
+     "form": "call",
+     "target": "op1f_led_strip_meter",
+     "does": "Moves the lights on while the disk mode is open, then loads the same address."
+    },
+    {
+     "address": "0x8491aae8",
+     "form": "word",
+     "target": "led_strip_mtp_read",
+     "does": "Marks that something goes by, and hands the call to the firmware's function."
+    },
+    {
+     "address": "0x8491aaec",
+     "form": "word",
+     "target": "led_strip_mtp_write",
+     "does": "Marks that something goes by, and hands the call to the firmware's function."
+    }
+   ]
+  }
+ ]
+}

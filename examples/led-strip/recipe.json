@@ -1,0 +1,27 @@
+{
+  "about": "The row of lights on the right side, while the disk mode is open: two lights beat, red and white, and in MTP a wave runs up the red ones when the unit receives, down the white ones when it sends. The firmware leaves the lights as they stood when the mode opens; the pack puts that right.",
+  "name": "led strip",
+  "version": 1,
+  "interface": 1,
+  "build": "build_l1_led_strip",
+  "sources": [
+    "examples/led-strip/led-strip.s",
+    "examples/led-strip/led-strip.cpp",
+    "examples/led-strip/led-strip_card.s",
+    "examples/led-strip/led-strip_table.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [],
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null,
+  "card": {
+    "level": 1,
+    "frame": null,
+    "pick": null,
+    "pictures": false
+  }
+}
