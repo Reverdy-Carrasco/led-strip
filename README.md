@@ -29,7 +29,7 @@ If the unit does not start, hold `Help` at boot to disable all packs, then delet
 
 **Version 1, 29 December 2026.** Validated in MTP on an OP-1 Field. Also checked in the [op1emu](https://github.com/atticusmas/op1emu) emulator with base 88, with real MTP copies, alone and next to eleven other packs.
 
-**Disk mode is not tested.** Use MTP, or back up your presets before you open disk mode.
+**Disk mode** has a bug of its own in OS 1.7.3, with or without this pack: it can damage the files you copy and delete your presets. Install [disk mode fix](https://github.com/Reverdy-Carrasco/disk-mode-fix) before you use it. `led strip` was checked in disk mode in the emulator, alone and with that pack.
 
 ## How it works
 

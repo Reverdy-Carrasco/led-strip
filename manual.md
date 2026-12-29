@@ -15,5 +15,5 @@ After the last wave, the LEDs show the volume again.
 
 - Browsing folders makes no wave, only copying files does.
 - In disk mode, the LEDs pulse but do not follow the copies.
-- Disk mode is not tested: use MTP, or back up your presets first.
+- Disk mode has a bug of its own, with or without this pack, that can delete your presets: install `disk mode fix` before you use it.
 - There is nothing to set.
